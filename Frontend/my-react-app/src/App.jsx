@@ -1,17 +1,17 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 import Test from './components/test'
 function App() {
-  const [count, setCount] = useState(0)
-
+  const [count, setCount] = useState(100)
   return (
-    // it can only return one element, so we have to wrap it in a div or a fragment
     <>
-      <Test name = "SHRIVARDHAN" />
+    <div className="App">
+      <h1>Count: {count}</h1>
+      <button onClick={() => setCount(count + 10)}>Increment</button>
+      <button onClick={() => setCount(count - 20)}>Decrement</button>
+    </div>
+    <Test />
     </>
   )
 }
-
 export default App

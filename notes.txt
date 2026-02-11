@@ -113,4 +113,18 @@ types of storage of browser
 difference between git and github?
 	git - distributed version control system (VCS)
 	github - GitHub is a cloud platform that hosts Git repositories online.
-	stgging environmentqzw
+	stgging environment
+
+Hooks: Special functions that allow developers to hook into state and lifecycle of React components.
+State: One or more data values associated with a React component instance.
+Lifecycle: The events associated with a React component instance (create, render, destroy, etc).
+
+useState Hook - 
+	const [val, setVal] = useState(100);
+	This is how React creates state inside a functional component.
+
+useEffect hook- 
+	useEffect(()
+	{
+		console.log("value changed: ${myValue}");
+	},[myValue]);
