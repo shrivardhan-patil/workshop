@@ -1,0 +1,116 @@
+DAY 1
+
+MERN-
+	mongodb	
+	express.js
+	react
+	node.js
+
+what is browser?
+	tool to open website. it understands html, css, JS. You enter a URL in the address bar. The browser sends a request to a web server. The server sends back data (HTML, CSS, 	JavaScript). The browser renders it into a readable web page
+
+what is domain?
+	name you type in browser. they have unique ip address.You type a domain (e.g., google.com) in the browser. The DNS (Domain Name System) converts it into an IP address.The browser 	connects to that IP. The website loads
+
+Mongodb?
+	NoSQL, document-oriented database used to store, manage, and retrieve data in a flexible JSON-like format. and collections
+	Key features of MongoDB
+	1. No fixed schema - Different documents can have different fields
+	2. JSON-like format (BSON) - Easy to read and write
+	3. High performance - Fast read/write operations
+	4. Scalable - Handles large data using sharding
+	5. Open source - Free and widely used
+
+Express?
+	Express.js is a lightweight web framework for Node.js used to build web servers and REST APIs easily and quickly. less code
+
+node.js?
+	Node.js is a JavaScript runtime environment that allows you to run JavaScript outside the browser, mainly on the server side.
+	handles the data
+	-Client sends request
+	-Node.js receives it
+	-Event loop handles the request
+	-Response is sent back
+
+react.js?
+	React is used to build the frontend (UI) of a website or web app. instead of html, css, javascript
+	Makes UI code reusable and manageable
+	SPA- Single page application
+	concepts in react - components, jsx, states, props, virtual dom
+
+what is frontend dev? 
+    focus on visual part
+    what users see, click and intereact
+
+html = hyper text markup language
+html tags:
+    div - container, rectangular area for content
+    span - inline container element used to group and apply styles
+    h1 to h6 - title
+    p - paragraph
+    a - anchor - clickable links
+    img - an image 
+	// structure
+    html
+    head - haves metadata
+    body
+html attributes:
+	additional information about element
+	written inside openning tags
+	format :- name = "value"
+	eg,
+		id -
+		class -
+		src- source path(img,)
+		href - link 
+semantic tags: Semantic HTML tags are tags that clearly describe their meaning and purpose to both the browser and developer.
+	header
+	nav - navigation links
+	main
+	section - groups related content
+
+CSS - 	Cascading style sheet -Styling the web
+	fields = color, background(image, color) font, border, margin, padding , width, height- 200px, 100%, 1.3em;
+	how to include css in html?
+		inline - inside html tag <p color: blue>
+		internal - <style>  p {color: blue} </style>
+		external - including external css file. inside head tag <link rel="stylesheet" href="styles.css">
+	css selectors-
+		element selector- p, h1, h2{color: yellow}
+		id selector - #para1, #para2{color: black}
+		class selector - .center{color: red}
+	css flexbox - arrange in one direction - vertically or horizontally - even choose right to left
+	css grid system - automatically arrages items in main by give only rows and columns
+	
+javascript: intereact with html, css
+	variable, 
+	query selector -- getelementbyID, getelementbyclass, getelementbytag(/we can perform operations on particular tags)
+	events - actions perfromed by user or browser that JavaScript can detect and respond to 
+		onclick
+		mouseevents
+	DOM- document object model is treelike structure
+		Change text, color, images
+		Handle events (click, input)
+		Build interactive websites
+	
+Developer mode - inspect element 
+
+react js:
+	 A JavaScript library used to build user interfaces, especially single-page applications (SPAs).
+
+Source control - most famous -> GitHub -> Opensource
+
+
+
+
+DAY 2
+
+types of storage of browser
+	local storage - Stores data permanently (until manually deleted), Data remains even after browser is closed
+	session storage - Stores data temporarily, Data is deleted when the browser tab is closed
+	cookies storage - Small data stored in browser, Storage limit ≈ 4 KB, Can have expiry date
+
+difference between git and github?
+	git - distributed version control system (VCS)
+	github - GitHub is a cloud platform that hosts Git repositories online.
+	stgging environmentqzw
